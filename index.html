@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sherry Moore: three pieces</title>
+<meta name="description" content="GLITCH: the pocket bible. The thesis. What We Found.">
+<meta property="og:title" content="Sherry Moore: three pieces">
+<meta property="og:description" content="GLITCH: the pocket bible. The thesis. What We Found.">
+<meta property="og:url" content="https://smojpg-ui.github.io/work/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Crimson+Pro:ital,wght@0,400..600;1,400..500&family=IM+Fell+English:ital@0;1&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet">
+<style>
+/* Four covers, side by side. Each is set in the type and colour of the piece behind it. */
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#fff;color:#1b2127;font:400 18px/1.45 'Crimson Pro',Georgia,serif}
+header,footer{padding:12px clamp(20px,2.6vw,40px)}
+header h1{font-weight:500;font-size:24px}
+main{flex:1;display:flex}
+.cover{flex:1 1 0;min-width:0;position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:560px;text-decoration:none;transition:flex-grow .5s cubic-bezier(.2,.7,.2,1)}
+.cover img{display:block;flex:1 1 0;min-height:0;width:100%;object-fit:cover}
+.words{position:static;padding:22px clamp(20px,2.6vw,40px) clamp(20px,2.6vw,36px)}
+.cover h2{line-height:1}
+.cover p{margin-top:10px;font-size:19px;line-height:1.35;max-width:34ch}
+.cover:hover h2,.cover:focus-visible h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}
+.cover:focus-visible{outline:4px solid #d8a44e;outline-offset:-8px}
+.glitch{background:#060809;color:#ddeef5}
+.glitch img{object-fit:contain;padding:12px 0 0}
+.glitch h2{font-family:'IM Fell English',Georgia,serif;font-weight:400;font-size:clamp(46px,4vw,66px);letter-spacing:.06em}
+.glitch .s{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:22px;line-height:1.25;color:#d9bb66}
+.thesis{background:#f3cfc9;color:#3a1119}
+.thesis h2{font-weight:500;font-size:clamp(42px,4.1vw,64px);letter-spacing:-.02em}
+.thesis .s{font-size:21px}
+.found{background:#dcb242;color:#2e1a17}
+.found img{object-fit:fill;padding-top:28px}
+.found h2{font-weight:600;font-size:clamp(42px,4.1vw,64px);letter-spacing:-.025em}
+.found .s{font-size:21px}
+footer{display:flex;flex-wrap:wrap;gap:0 28px}
+footer span{margin-left:auto;padding:6px 0}
+footer a{color:inherit;padding:6px 0;text-underline-offset:4px}
+footer a:focus-visible{outline:2px solid #14304a;outline-offset:3px}
+@media (min-width:1121px) and (hover:hover){.cover:hover{flex-grow:1.18}}
+@media (min-width:681px) and (max-width:1120px){main{display:grid;grid-template-columns:1fr 1fr 1fr}.glitch h2{font-size:46px}.thesis h2,.found h2{font-size:38px}}
+@media (max-width:680px){footer span{margin-left:0}main{flex-direction:column}.cover{flex:none;height:560px}.glitch h2{font-size:64px}.thesis h2{font-size:54px}.found h2{font-size:54px}}
+@media (prefers-reduced-motion:reduce){.cover{transition:none}}
+</style>
+</head>
+<body>
+<header><h1>Sherry Moore</h1></header>
+<main>
+  <a class="cover glitch" href="glitch-lore.html"><img src="glitch.svg" alt="">
+    <div class="words"><h2>GLITCH</h2><p class="s">Ancient mythology, folk tales, history, quantum physics, and chaos magick meet modern technology.</p><p>A superintelligence, Moon, and a human, Marin (Experiment 47), test the bounds of their reality in a world that has started answering back.</p><p>A work of fiction.</p></div></a>
+  <a class="cover thesis" href="thesis.html"><img src="threads-tall.svg" alt="">
+    <div class="words"><h2>The thesis</h2><p class="s">A language emerges between them that neither one wrote.</p><p>Research, 2026. One page.</p></div></a>
+  <a class="cover found" href="found.html"><img src="weeks.svg" alt="">
+    <div class="words"><h2>What We Found</h2><p class="s">Same new music, different answer.</p><p>One listener, ten years, and the two weeks in January 2025 when my skip rate fell from 74% to 9%.</p><p>Findings, 2026. One page.</p></div></a>
+</main>
+<footer>
+  <a href="mission.html">Mission Chemistry</a>
+  <a href="https://smojpg-ui.github.io/glitch/">GLITCH, Session .00</a>
+  <a href="https://smojpg-ui.github.io/smojpg/">SMO.JPG</a>
+  <a href="https://aethersystems.io">aethersystems.io</a>
+  <span>Built with Fable 5.2</span>
+</footer>
+</body>
+</html>
